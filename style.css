@@ -1,0 +1,134 @@
+:root{
+  --verde-sena: #2fa84f;
+  --texto: #222;
+  --fondo: #ffffff;
+  --gris-claro: #f6f8fb;
+  --danger: #d9534f;
+}
+
+*{box-sizing:border-box; font-family: 'Segoe UI', Roboto, Arial, sans-serif}
+body{
+  margin:0;
+  background: linear-gradient(180deg,#fbfdfb,#ffffff);
+  color:var(--texto);
+  min-height:100vh;
+}
+
+/* Contenedor central */
+.container{
+  max-width:1000px;
+  margin:18px auto;
+  padding:0 16px;
+}
+
+/* Branding / center logo + title */
+.branding{
+  text-align:center;
+  padding-top:18px;
+  padding-bottom:8px;
+}
+.center-logo{
+  width:90px;
+  display:block;
+  margin:0 auto 6px;
+}
+#main-title{
+  margin:0;
+  color:var(--verde-sena);
+  font-size:28px;
+  font-weight:700;
+}
+
+/* Login */
+.login-card{
+  margin:36px auto;
+  padding:22px;
+  background: white;
+  border-radius:10px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+  text-align:left;
+  max-width:520px;
+}
+.login-card h2{ text-align:center; color:var(--verde-sena); margin-bottom:8px; }
+
+label{ display:block; margin:12px 6px 6px; font-weight:600; color:#333; }
+input[type="text"], input[type="password"], select{
+  width:100%;
+  padding:10px 12px;
+  border-radius:6px;
+  border:1px solid #e1e6ef;
+  background: #fff;
+  outline:none;
+  font-size:14px;
+}
+input:focus{ box-shadow:0 0 0 3px rgba(47,168,79,0.08); border-color:var(--verde-sena); }
+
+.buttons{ margin-top:14px; text-align:center; }
+.btn{
+  padding:8px 12px;
+  border-radius:6px;
+  border:none;
+  cursor:pointer;
+  font-weight:700;
+  background: #eef6ef;
+  color:var(--verde-sena);
+}
+.btn.primary{ background:var(--verde-sena); color:white; }
+.btn.danger{ background:var(--danger); color:white; }
+
+/* App: user row */
+.user-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:8px;
+}
+.user-info{ font-weight:700; color:#333; }
+
+/* Message area */
+.message{
+  background:#fff3cd;
+  color:#856404;
+  padding:10px 12px;
+  border-radius:6px;
+  margin-bottom:12px;
+  border:1px solid #ffeeba;
+}
+.hidden{ display:none; }
+
+/* Controls */
+.controls{ margin-bottom:16px; background:white; padding:12px; border-radius:10px; box-shadow: 0 6px 20px rgba(0,0,0,0.03); }
+.control-row{ display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+#ficha-select{ max-width:260px; }
+
+/* Info panel */
+.saved-info{ margin-top:12px; }
+
+/* Table */
+.table-section{ background:white; padding:12px; border-radius:10px; box-shadow: 0 6px 20px rgba(0,0,0,0.03); }
+#aprendices-table{ width:100%; border-collapse:collapse; margin-top:8px; }
+#aprendices-table th, #aprendices-table td{
+  padding:10px 8px; border-bottom:1px solid #eef2f8; text-align:left; font-size:14px;
+}
+#aprendices-table thead th{ background: #f1f5f1; font-weight:700; color:var(--verde-sena); }
+
+/* Retiro voluntario highlight */
+.retiro{
+  background: linear-gradient(90deg, rgba(217,83,79,0.06), rgba(255,214,214,0.04));
+  border-left:4px solid var(--danger);
+}
+
+/* Footer */
+.site-footer{
+  margin-top:18px;
+  text-align:center;
+  color:#555;
+  padding:12px;
+  font-size:14px;
+}
+
+/* Responsive */
+@media (max-width:700px){
+  .control-row{ flex-direction:column; align-items:stretch; }
+  .user-row{ flex-direction:column; align-items:flex-start; gap:8px; }
+}
